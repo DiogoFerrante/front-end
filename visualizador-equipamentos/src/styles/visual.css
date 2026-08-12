@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #E0E1DD;
+}
+
+.app-container {
+    text-align: center;
+    padding: 20px;
+}
+
+.titulo {
+    color: #0D1B2A;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    width: 250px;
+    margin: 10px;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.imagem {
+    width: 100%;
+    height: 150px;
+}
+
+.nome-equipe {
+    color: #1B263B;
+    font-size: 20px;
+}
+
+.funcao {
+    color: #555;
+    font-size: 14px;
+}
+
+.status {
+    margin-top: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+}
+
+.operando {
+    background-color: #28a745;
+}
+
+.em-manutenção {
+    background-color: #ff9800;
+}
+
+.desligado {
+    background-color: #dc3545;
+}
